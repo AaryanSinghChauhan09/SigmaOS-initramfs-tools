@@ -7,6 +7,11 @@
 use std::collections::BTreeMap;
 use std::fmt;
 
+pub mod mkinitramfs;
+pub use mkinitramfs::{
+    parse_initramfs_conf, parse_modules_file, BuildReport, MkError, MkInitramfs,
+};
+
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct Tools {
     pub id: String,

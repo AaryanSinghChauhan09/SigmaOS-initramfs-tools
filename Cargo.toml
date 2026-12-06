@@ -8,3 +8,7 @@ description = "SigmaOS initramfs-tools component - boot"
 [lib]
 name = "initramfs_tools"
 path = "src/lib.rs"
+
+[dependencies]
+module_deps = { path = "../SigmaOS-module-deps", package = "SigmaOS-module-deps" }
+sigmaos_initramfs = { path = "../SigmaOS-initramfs" }
