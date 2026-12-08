@@ -1,23 +1,28 @@
-// SPDX-License-Identifier: GPL-3.0-or-later
-//! SigmaOS-initramfs-tools: initramfs tools component model.
-//!
-//! mkinitramfs-style initramfs builder: initramfs.conf/modules
-//! file parsing, module resolution via modules.dep, staging,
-//! hooks, and cpio+compression packing (see mkinitramfs.rs).
+//! initramfs-tools — backend-dispatch library.
+#![forbid(unsafe_code)]
+use std::ffi::OsString;
+use std::path::PathBuf;
+use std::process::{Command, ExitStatus};
 
-pub mod mkinitramfs;
-pub use mkinitramfs::{
-    parse_initramfs_conf, parse_modules_file, BuildReport, MkError, MkInitramfs,
-};
+/// Locate a backend binary on PATH or in sbin dirs.
+pub fn find_backend(name: &str) -> Option<String> {
+    let mut cands = vec![name.to_string()];
+    for d in [
+        "/usr/sbin",
+        "/sbin",
+        "/usr/bin",
+        "/usr/local/sbin",
+        "/usr/local/bin",
+    ] {
+        cands.push(format!("{d}/{name}"));
+    }
+    cands.into_iter().find(|c| PathBuf::from(c).exists())
+}
 
-#[cfg(test)]
-mod tests {
-    use super::*;
-
-    #[test]
-    fn conf_parse() {
-        let (mode, comp) = parse_initramfs_conf("MODULES=most\nCOMPRESS=zstd\n");
-        assert_eq!(mode, "most");
-        assert_eq!(comp, "zstd");
+/// Run backend with args.
+pub fn run_backend(name: &str, args: &[OsString]) -> std::io::Result<Option<ExitStatus>> {
+    match find_backend(name) {
+        Some(b) => Ok(Some(Command::new(b).args(args).status()?)),
+        None => Ok(None),
     }
 }
