@@ -10,5 +10,5 @@ name = "initramfs_tools"
 path = "src/lib.rs"
 
 [dependencies]
-module_deps = { path = "../SigmaOS-module-deps", package = "SigmaOS-module-deps" }
-sigmaos_initramfs = { path = "../SigmaOS-initramfs" }
+module_deps = { git = "https://github.com/AaryanSinghChauhan09/SigmaOS-module-deps.git", rev = "d3eedc7e29e83555085f0419dc7176fa9fc0f34a", package = "SigmaOS-module-deps" }
+sigmaos_initramfs = { git = "https://github.com/AaryanSinghChauhan09/SigmaOS-initramfs.git", rev = "a7186ebcdd0a206408861a57f75298c582459149" }

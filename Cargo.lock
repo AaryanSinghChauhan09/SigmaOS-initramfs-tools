@@ -13,6 +13,7 @@ dependencies = [
 [[package]]
 name = "SigmaOS-module-deps"
 version = "0.1.0"
+source = "git+https://github.com/AaryanSinghChauhan09/SigmaOS-module-deps.git?rev=d3eedc7e29e83555085f0419dc7176fa9fc0f34a#d3eedc7e29e83555085f0419dc7176fa9fc0f34a"
 
 [[package]]
 name = "adler2"
@@ -457,6 +458,7 @@ checksum = "f8fadd59c855ef2080decdef8ff161eb6661b86933c9d82e5ba29dc602a55aba"
 [[package]]
 name = "sigmaos_initramfs"
 version = "0.1.0"
+source = "git+https://github.com/AaryanSinghChauhan09/SigmaOS-initramfs.git?rev=a7186ebcdd0a206408861a57f75298c582459149#a7186ebcdd0a206408861a57f75298c582459149"
 dependencies = [
  "clap",
  "env_logger",
