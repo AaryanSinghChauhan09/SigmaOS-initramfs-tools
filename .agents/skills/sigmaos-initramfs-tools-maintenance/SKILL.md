@@ -1,6 +1,6 @@
 ---
 name: sigmaos-initramfs-tools-maintenance
-description: Maintain SigmaOS-initramfs-tools (system): initramfs tools component
+description: "Maintain SigmaOS-initramfs-tools (system): initramfs tools component"
 ---
 
 # SigmaOS-initramfs-tools Maintenance & Parity Skill
