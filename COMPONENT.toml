@@ -3,7 +3,7 @@ name = "SigmaOS-initramfs-tools"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "initramfs tools component"
+description = "initramfs-tools — Debian mkinitramfs/update-initramfs model"
 upstream = []
 
 [contract]
