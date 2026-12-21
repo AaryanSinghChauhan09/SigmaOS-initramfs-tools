@@ -7,7 +7,7 @@ description = "initramfs-tools — Debian mkinitramfs/update-initramfs model"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-initramfs-tools"]
 depends_on = []
 
 [maturity]
