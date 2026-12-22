@@ -1,6 +1,6 @@
 # SigmaOS-initramfs-tools
 
-- **Description:** initramfs tools component
+- **Description:** initramfs-tools — Debian mkinitramfs/update-initramfs model
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~929 non-empty LOC
 - **Tests:** `tests/` present
