@@ -4,7 +4,7 @@ initramfs tools component
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-initramfs-tools`
 - **Maturity:** Implemented
 - **Language:** rust
 
