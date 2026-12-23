@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** initramfs-tools — Debian mkinitramfs/update-initramfs model
+- **Description:** Debian mkinitramfs/update-initramfs model
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-initramfs-tools` · Version `0.1.0` · Kind `boot` · Category `Boot`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

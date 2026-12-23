@@ -4,7 +4,7 @@ initramfs tools component
 
 ## Overview
 
-`SigmaOS-initramfs-tools` — initramfs-tools — Debian mkinitramfs/update-initramfs model. It follows the fleet-wide
+`SigmaOS-initramfs-tools` — Debian mkinitramfs/update-initramfs model. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

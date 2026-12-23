@@ -3,7 +3,7 @@ name = "SigmaOS-initramfs-tools"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "initramfs-tools — Debian mkinitramfs/update-initramfs model"
+description = "Debian mkinitramfs/update-initramfs model"
 
 [lib]
 name = "initramfs_tools"
