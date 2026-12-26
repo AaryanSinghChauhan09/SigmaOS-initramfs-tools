@@ -36,6 +36,14 @@ fn main() -> ExitCode {
         .unwrap_or("")
         .to_string();
     let mut args: Vec<OsString> = env::args_os().skip(1).collect();
+    if args.iter().any(|a| a == "-h" || a == "--help") {
+        println!("usage: initramfs-tools [mkinitramfs|update] [args...] | --version | --help");
+        return ExitCode::SUCCESS;
+    }
+    if args.iter().any(|a| a == "-V" || a == "--version") {
+        println!("sigmaos-initramfs-tools {}", env!("CARGO_PKG_VERSION"));
+        return ExitCode::SUCCESS;
+    }
     if MAP.iter().any(|(c, _)| *c == base) {
         let backends: &[&str] = MAP
             .iter()

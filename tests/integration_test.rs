@@ -31,3 +31,25 @@ fn initrd_path_and_hook_scan_work_on_isolated_root() {
     assert!(path.to_string_lossy().contains("6.12.0-sigmaos-amd64"));
     let _ = std::fs::remove_dir_all(&root);
 }
+
+#[test]
+fn cli_help_and_version_succeed_aaa() {
+    // Arrange
+    let bin = env!("CARGO_BIN_EXE_SigmaOS-initramfs-tools");
+
+    // Act
+    let help = std::process::Command::new(bin)
+        .arg("--help")
+        .output()
+        .unwrap();
+    let ver = std::process::Command::new(bin)
+        .arg("--version")
+        .output()
+        .unwrap();
+
+    // Assert
+    assert!(help.status.success());
+    assert!(String::from_utf8_lossy(&help.stdout).contains("initramfs-tools"));
+    assert!(ver.status.success());
+    assert!(String::from_utf8_lossy(&ver.stdout).contains("sigmaos-initramfs-tools"));
+}
