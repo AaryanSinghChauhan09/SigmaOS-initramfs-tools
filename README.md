@@ -2,14 +2,14 @@
 
 - **Description:** Debian mkinitramfs/update-initramfs model
 - **Language:** rust · **Maturity:** Implemented
-- **Implementation:** Rust crate — 3 source file(s), ~929 non-empty LOC
+- **Implementation:** Rust crate — 3 source file(s), ~937 non-empty LOC
 - **Tests:** `tests/` present
 - **Provides:** `sigmaos-initramfs-tools`
 
 ## CLI
 
 ```
-usage: initramfs-tools <command> [args]
+usage: initramfs-tools [mkinitramfs|update] [args...] | --version | --help
 ```
 
 ## Next milestone
