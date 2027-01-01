@@ -4,3 +4,4 @@
 # This keeps repositories clean and follows the SigmaOS model
 
 Cargo.lock
+/dist
