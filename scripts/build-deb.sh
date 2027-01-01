@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: initramfs generation and management tools
- initramfs generation and management tools
+ SigmaOS component: initramfs generation and management tools
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
