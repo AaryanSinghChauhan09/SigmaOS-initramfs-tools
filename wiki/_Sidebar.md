@@ -1,6 +1,7 @@
 ## SigmaOS-initramfs-tools
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-initramfs-tools — Development Plan
 - [initramfs-tools_Wiki](initramfs-tools_Wiki.md) — SigmaOS-initramfs-tools Component Wiki
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-SigmaOS-initramfs-tools — Regression Matrix
 - [SIGMAOS-INITRAMFS-TOOLS_Wiki](SIGMAOS-INITRAMFS-TOOLS_Wiki.md) — SigmaOS-SigmaOS-initramfs-tools Component Wiki
